@@ -14,6 +14,7 @@ TagManager:
   - body
   - fireball
   - Target
+  - Ground
   layers:
   - Default
   - TransparentFX
@@ -21,9 +22,9 @@ TagManager:
   - 
   - Water
   - UI
-  - 
-  - 
-  - 
+  - Player
+  - Stair
+  - Ground
   - 
   - 
   - 

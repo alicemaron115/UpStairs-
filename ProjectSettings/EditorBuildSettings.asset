@@ -5,18 +5,24 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/TitleScene.unity
     guid: 299d4ed5fbb47124dbf9cd79a6ae8d7b
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/TrySense.unity
     guid: 07827148484f22742be66bb6f755c05d
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/AimLab.unity
     guid: b7bf733103a4cba4d91e4e6206876618
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/ScoreScene.unity
     guid: f5487a96a3b3f894f935260d3b29054a
+  - enabled: 1
+    path: Assets/Scenes/UpStairsTitle.unity
+    guid: b52f50232bf69a24e9159ef98df8dd51
+  - enabled: 1
+    path: Assets/Scenes/UpStairs.unity
+    guid: 0f3a6cebbe312224f8d1e3a7800fdf03
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
